@@ -1,0 +1,85 @@
+<!DOCTYPE HTML>
+<html dir="rtl" lang="ar">
+
+<head>
+  <title>لوفينغ هومز </title>
+  <link rel="stylesheet" href="CSS/main.css">
+</head>
+
+<body>
+
+  <header>
+    <a href="index.html">
+      <img src="الصور/Logo.png" alt="شعار موقع Loving Homes" class="logo" />
+    </a>
+    <span>موقع Loving Homes  </span>
+  </header>
+  <div>
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a href="services.html">خدماتنا</a>
+    <a href="packages.html">حزم الرعاية</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="booking.html" style="color: yellow; font-weight: bold;">احجز الآن</a>
+    <a href="contact.html">اتصل بنا</a>
+    <a href="site-map.html">خريطة الموقع</a>
+<span class="zoom-buttons">
+   <button id="zoom-in" onclick="zoomIn()">+</button>
+   <button id="zoom-out" onclick="zoomOut()">-</button>
+   <button id="dark-mode-btn" onclick="toggleDarkMode()" title="الوضع المظلم">🌙</button>
+ </span>
+</div>
+
+<section class="hero">
+    <h1>مرحباً بكم في Loving Homes</h1>
+    <h2>نحن لا نوفر مجرد مكان لرعاية حيوانك نحن نوفر بيتاً مليئاً بالمحبة والرعاية لقطتك وكلبك.</h2>
+   
+    </div>
+</section>
+
+  <section class="content-section">
+    <h2>  جولة من داخل الفندق عن معاملتنا للحيوانات الأليفة</h2>
+    <video width="500" height="280" controls>
+      <source src="الفيديوهات/intro.mp4.mp4" type="video/mp4" />
+      متصفحك لا يدعم عرض الفيديو.
+    </video>
+  </section>
+<h1>روابط تنقل سريع بين الصفحات:</h1>
+  <section class="content-section">
+    <button onclick="document.location='about.html'">من نحن</button>
+    <button onclick="document.location='services.html'">خدماتنا</button>
+    <button onclick="document.location='gallery.html'"> معرض الصور </button>
+    <button onclick="document.location='booking.html'">احجز الآن </button>
+    <button onclick="document.location='contact.html'">اتصل بنا</button>
+    <button onclick="document.location='site-map.html'">خريطة الموقع</button>
+  </section>
+
+  <div class="social-links">
+    <h3>مواقع التواصل</h3>
+    <a href="https://www.instagram.com/lovinghomes/" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; padding: 8px 15px; border-radius: 8px; transition: background-color 0.3s;">
+      <img src="الصور/انستقرام.png" alt="إنستغرام" style="width: 35px; height: 35px; vertical-align: middle; margin-left: 8px; border-radius: 5px;">
+      إنستغرام
+    </a>
+    <a href="https://www.youtube.com/@lovinghomes" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; padding: 8px 15px; border-radius: 8px; transition: background-color 0.3s;">
+      <img src="الصور/يوتيوب.png" alt="يوتيوب" style="width: 35px; height: 35px; vertical-align: middle; margin-left: 8px; border-radius: 5px;">
+      يوتيوب
+    </a>
+    <a href="https://web.facebook.com/lovinghomes" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; padding: 8px 15px; border-radius: 8px; transition: background-color 0.3s;">
+      <img src="الصور/فيسبوك .jpg" alt="فيسبوك" style="width: 35px; height: 35px; vertical-align: middle; margin-left: 8px; border-radius: 5px;">
+      فيسبوك
+    </a>
+  </div>
+
+<footer>حقوق النشر © 2026 موقع Loving Homes</footer>
+
+<button id="back-to-top" title="العودة للأعلى">↑</button>
+
+<audio id="Sound">
+    <source src="الاصوات/click.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>

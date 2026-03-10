@@ -1,0 +1,197 @@
+<!DOCTYPE HTML>
+<html dir="rtl">
+
+<head>
+  <title>خريطة الموقع - Loving Homes</title>
+  <link rel="stylesheet" href="CSS/main.css">
+  <style>
+    /* كود التنسيقات الخاصة بصفحة خريطة الموقع */
+    .sitemap-container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+    
+    .sitemap-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    
+    .sitemap-header h2 {
+      color: #4CAF50;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    
+    .sitemap-header p {
+      color: #666;
+      font-size: 18px;
+    }
+    
+    .sitemap-image {
+      text-align: center;
+      margin: 30px 0;
+      min-height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .sitemap-image img {
+      max-width: 100%;
+      max-height: 500px;
+      width: auto;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    
+    .sitemap-links {
+      background-color: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin-top: 30px;
+    }
+    
+    .sitemap-links h3 {
+      color: #4CAF50;
+      margin-top: 0;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    
+    .sitemap-links ul {
+      list-style: none;
+      padding: 0;
+    }
+    
+    .sitemap-links li {
+      margin: 12px 0;
+      padding: 10px;
+      border-bottom: 1px solid #eee;
+    }
+    
+    .sitemap-links li:last-child {
+      border-bottom: none;
+    }
+    
+    .sitemap-links a {
+      color: #333;
+      text-decoration: none;
+      font-size: 18px;
+      display: block;
+      transition: color 0.3s;
+    }
+    
+    .sitemap-links a:hover {
+      color: #4CAF50;
+    }
+    
+    .sitemap-links .page-description {
+      display: block;
+      color: #888;
+      font-size: 14px;
+      margin-top: 5px;
+    }
+    
+    /* تجاوب الصفحة مع الشاشات الصغيرة RESPONSIVE */
+    @media (max-width: 600px) {
+      .sitemap-container {
+        padding: 10px;
+      }
+      
+      .sitemap-header h2 {
+        font-size: 24px;
+      }
+      
+      .sitemap-links a {
+        font-size: 16px;
+      }
+    }
+    
+    .social-links h3 {
+      color: #f0f0f0;
+      margin-bottom: 10px;
+    }
+    .social-links a {
+      color: #f0f0f0;
+      text-decoration: none;
+      margin: 0 10px;
+      vertical-align: middle;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .social-links a img {
+      vertical-align: middle;
+      width: 20px;  
+      height: 20px;
+      margin-left: 5px; 
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <a href="index.html">
+    <img src="الصور/Logo.png" alt="شعار موقع Loving Homes" class="logo" />
+  </a>
+  <span>موقع Loving Homes</span>
+</header>
+
+<div>
+  <a href="index.html">الرئيسية</a>
+  <a href="about.html">من نحن</a>
+  <a href="services.html">خدماتنا</a>
+  <a href="packages.html">حزم الرعاية</a>
+  <a href="gallery.html">معرض الصور</a>
+  <a href="booking.html" style="color: yellow; font-weight: bold;">احجز الآن</a>
+  <a href="contact.html">اتصل بنا</a>
+  <a href="site-map.html">خريطة الموقع</a>
+<span class="zoom-buttons">
+  <button id="zoom-in" onclick="zoomIn()">+</button>
+  <button id="zoom-out" onclick="zoomOut()">-</button>
+  <button id="dark-mode-btn" onclick="toggleDarkMode()" title="الوضع المظلم">🌙</button>
+ </span>
+</div>
+
+<section class="content-section" style="min-height: calc(100vh - 400px); display: flex; flex-direction: column; align-items: center; justify-content: center;">
+  <h2>خريطة الموقع</h2>
+  <p>استخدم خريطة الموقع التالية للتنقل بسهولة بين صفحات موقع Loving Homes والتعرف على جميع الخدمات والمعلومات المتاحة.</p>
+  
+  <!-- صورة خريطة الموقع -->
+  <div class="sitemap-image" style="text-align: center; margin-top: 20px;">
+    <img src="الصور/خريطة الموقع.png" alt="خريطة الموقع" style="max-width: 100%; max-height: 500px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
+  </div>
+</section>
+
+<div class="social-links" style="margin-top: 20px;">
+  <h3>تابعنا على</h3>
+  <a href="https://www.instagram.com/lovinghomes/" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; padding: 8px 15px; border-radius: 8px; transition: background-color 0.3s;">
+    <img src="الصور/انستقرام.png" alt="إنستغرام" style="width: 35px; height: 35px; vertical-align: middle; margin-left: 8px; border-radius: 5px;">
+    إنستغرام
+  </a>
+  <a href="https://www.youtube.com/@lovinghomes" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; padding: 8px 15px; border-radius: 8px; transition: background-color 0.3s;">
+    <img src="الصور/يوتيوب.png" alt="يوتيوب" style="width: 35px; height: 35px; vertical-align: middle; margin-left: 8px; border-radius: 5px;">
+    يوتيوب
+  </a>
+  <a href="https://web.facebook.com/lovinghomes" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; padding: 8px 15px; border-radius: 8px; transition: background-color 0.3s;">
+    <img src="الصور/فيسبوك .jpg" alt="فيسبوك" style="width: 35px; height: 35px; vertical-align: middle; margin-left: 8px; border-radius: 5px;">
+    فيسبوك
+  </a>
+</div>
+
+<footer>حقوق النشر © 2026 موقع Loving Homes</footer>
+
+<button id="back-to-top" title="العودة للأعلى">↑</button>
+
+<audio id="Sound">
+  <source src="الاصوات/click.mp3" type="audio/mpeg">
+</audio>
+
+<script src="js/main.js"></script>
+
+</body>
+
+</html>
+

@@ -1,0 +1,254 @@
+<!DOCTYPE HTML>
+<html dir="rtl">
+<head>
+  <title>احجز الآن - Loving Homes</title>
+  <link rel="stylesheet" href="CSS/main.css">
+  <style>
+    /* كود التنسيقات الخاصة بصفحة الحجز */
+    .booking-form {
+      max-width: 600px;
+      margin: 20px auto;
+      text-align: right;
+    }
+    
+    .form-group {
+      margin-bottom: 20px;
+    }
+    
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+      color: #4CAF50;
+      font-size: 16px;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      font-size: 16px;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: #4CAF50;
+      outline: none;
+    }
+    
+    .form-group textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+    
+    .form-section {
+      background-color: #f9f9f9;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 25px;
+      border: 2px solid #4CAF50;
+    }
+    
+    .form-section h3 {
+      color: #4CAF50;
+      margin-top: 0;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #4CAF50;
+    }
+    
+    .submit-btn {
+      background-color: #4CAF50;
+      color: white;
+      padding: 15px 40px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 18px;
+      font-weight: bold;
+      display: block;
+      margin: 20px auto;
+      transition: background-color 0.3s;
+    }
+    
+    .submit-btn:hover {
+      background-color: #45a049;
+    }
+    
+    /* تجاوب الصفحة مع الشاشات الصغيرة RESPONSIVE*/
+    @media (max-width: 600px) {
+      .booking-form {
+        width: 95%;
+        padding: 10px;
+      }
+      
+      .form-section {
+        padding: 15px;
+      }
+      
+      .form-group label {
+        font-size: 14px;
+      }
+      
+      .submit-btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <a href="index.html">
+    <img src="الصور/Logo.png" alt="شعار موقع Loving Homes" class="logo" />
+  </a>
+  <span>موقع Loving Homes</span>
+</header>
+
+<div>
+  <a href="index.html">الرئيسية</a>
+  <a href="about.html">من نحن</a>
+  <a href="services.html">خدماتنا</a>
+  <a href="packages.html">حزم الرعاية</a>
+  <a href="gallery.html">معرض الصور</a>
+  <a href="booking.html" style="color: yellow; font-weight: bold;">احجز الآن</a>
+  <a href="contact.html">اتصل بنا</a>
+  <a href="site-map.html">خريطة الموقع</a>
+<span class="zoom-buttons">
+    <button id="zoom-in" onclick="zoomIn()">+</button>
+    <button id="zoom-out" onclick="zoomOut()">-</button>
+    <button id="dark-mode-btn" onclick="toggleDarkMode()" title="الوضع المظلم">🌙</button>
+  </span>
+</div>
+
+<section class="content-section">
+  <h2>احجز الآن لحيوانك الأليف</h2>
+  <p>املأ النموذج التالي لتأكيد حجزك في فندق Loving Homes</p>
+</section>
+
+<form class="booking-form" action="#" method="post">
+  <!-- بيانات صاحب الحيوان -->
+  <div class="form-section">
+    <h3>بيانات صاحب الحيوان</h3>
+    
+    <div class="form-group">
+      <label for="ownerName">الاسم الكامل *</label>
+      <input type="text" id="ownerName" name="ownerName" required placeholder="أدخل اسمك الكامل">
+    </div>
+    
+    <div class="form-group">
+      <label for="phone">رقم الهاتف للتواصل *</label>
+      <input type="tel" id="phone" name="phone" required placeholder="أدخل رقم هاتفك">
+    </div>
+    
+    <div class="form-group">
+      <label for="email">البريد الإلكتروني *</label>
+      <input type="email" id="email" name="email" required placeholder="أدخل بريدك الإلكتروني">
+    </div>
+  </div>
+  
+  <!-- بيانات الحيوان الأليف -->
+  <div class="form-section">
+    <h3>بيانات الحيوان الأليف</h3>
+    
+    <div class="form-group">
+      <label for="petName">اسم الحيوان *</label>
+      <input type="text" id="petName" name="petName" required placeholder="أدخل اسم حيوانك الأليف">
+    </div>
+    
+    <div class="form-group">
+      <label for="petType">نوع الحيوان *</label>
+      <select id="petType" name="petType" required>
+        <option value="">اختر نوع الحيوان</option>
+        <option value="dog">كلب</option>
+        <option value="cat">قطة</option>
+      </select>
+    </div>
+  </div>
+  
+  <!-- تفاصيل الحجز -->
+  <div class="form-section">
+    <h3>تفاصيل الحجز</h3>
+    
+    <div class="form-group">
+      <label for="startDate">تاريخ البدء *</label>
+      <input type="date" id="startDate" name="startDate" required>
+    </div>
+    
+    <div class="form-group">
+      <label for="endDate">تاريخ الانتهاء *</label>
+      <input type="date" id="endDate" name="endDate" required>
+    </div>
+    
+    <div class="form-group">
+      <label for="serviceType">نوع الخدمة المطلوبة *</label>
+      <select id="serviceType" name="serviceType" required>
+        <option value="">اختر الخدمة المطلوبة</option>
+        <option value="hotel">إقامة فندقية</option>
+        <option value="entertainment">رعاية وترفيه</option>
+        <option value="personal">عناية شخصية</option>
+      </select>
+    </div>
+    
+    <div class="form-group">
+      <label for="notes">ملاحظات إضافية</label>
+      <textarea id="notes" name="notes" placeholder="أي تفاصيل طبية أو تعليمات خاصة بحيوانك الأليف..."></textarea>
+    </div>
+  </div>
+  
+  <button type="submit" class="submit-btn">تأكيد الحجز</button>
+</form>
+
+  <div class="social-links">
+  <h3>مواقع التواصل</h3>
+  <a href="https://www.instagram.com/lovinghomes/" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; padding: 8px 15px; border-radius: 8px; transition: background-color 0.3s;">
+    <img src="الصور/انستقرام.png" alt="إنستغرام" style="width: 35px; height: 35px; vertical-align: middle; margin-left: 8px; border-radius: 5px;">
+    إنستغرام
+  </a>
+  <a href="https://www.youtube.com/@lovinghomes" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; padding: 8px 15px; border-radius: 8px; transition: background-color 0.3s;">
+    <img src="الصور/يوتيوب.png" alt="يوتيوب" style="width: 35px; height: 35px; vertical-align: middle; margin-left: 8px; border-radius: 5px;">
+    يوتيوب
+  </a>
+  <a href="https://web.facebook.com/lovinghomes" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; padding: 8px 15px; border-radius: 8px; transition: background-color 0.3s;">
+    <img src="الصور/فيسبوك .jpg" alt="فيسبوك" style="width: 35px; height: 35px; vertical-align: middle; margin-left: 8px; border-radius: 5px;">
+    فيسبوك
+  </a>
+</div>
+
+<footer>حقوق النشر © 2026 موقع Loving Homes</footer>
+
+<button id="back-to-top" title="العودة للأعلى">↑</button>
+
+<audio id="Sound">
+  <source src="الاصوات/click.mp3" type="audio/mpeg">
+</audio>
+
+<script src="js/main.js"></script>
+
+<script>
+  // إضافة حدث لزر الإرسال
+  document.querySelector('.booking-form').addEventListener('submit', function(e) {
+    e.preventDefault(); // منع إرسال النموذج الفعلي
+    
+    //  كود لتشغيل صوت النقر بشريط التنقل
+    var sound = document.getElementById('Sound');
+    if (sound) {
+      sound.play().catch(function() {});
+    }
+    
+    // عرض رسالة نجاح عند تاكيد المستخدم الحجز
+    alert('تم استلام حجزك بنجاح! سنتواصل معك قريباً.');
+    
+    // العودة إلى الصفحة السابقة بعد تأكيد الحجز
+    window.history.back();
+  });
+</script>
+
+</body>
+</html>
+
